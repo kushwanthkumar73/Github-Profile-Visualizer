@@ -1,0 +1,46 @@
+/* Contributors Container */
+.contributors-profile-container {
+  margin-right: 12px;
+  margin-bottom: 12px;
+  position: relative;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.contributors-profile-container:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Contributor Profile Image */
+.contributor-profile {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  border: 2px solid #1e293b;
+  background-color: #0f172a;
+  object-fit: cover;
+  transition:
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.contributor-profile:hover {
+  border-color: #3b82f6;
+  opacity: 0.9;
+}
+
+/* Larger Screens */
+@media screen and (min-width: 768px) {
+  .contributors-profile-container {
+    margin-right: 20px;
+    margin-bottom: 20px;
+  }
+
+  .contributor-profile {
+    height: 52px;
+    width: 52px;
+    border-width: 3px;
+  }
+}

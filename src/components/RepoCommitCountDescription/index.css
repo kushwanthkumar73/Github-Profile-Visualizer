@@ -1,0 +1,16 @@
+.repoCommitCountDescHeading {
+  font-family: 'HK Grotesk';
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: left;
+  color: #cbd5e1;
+  letter-spacing: 0.3px;
+  margin-bottom: 6px;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.repoCommitCountDescHeading:hover {
+  opacity: 1;
+}

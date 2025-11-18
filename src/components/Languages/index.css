@@ -1,0 +1,59 @@
+.language {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 14px;
+  font-family: 'HK Grotesk';
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+  margin-right: 12px;
+  margin-bottom: 12px;
+  transition: all 0.25s ease;
+  cursor: default;
+  backdrop-filter: blur(6px);
+  border: 1px solid transparent;
+}
+
+/* Hover Glow */
+.language:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Large Screen */
+@media screen and (min-width: 768px) {
+  .language {
+    padding: 7px 18px;
+    font-size: 14px;
+  }
+}
+
+/* ==== Colors remain exact same ==== */
+
+.style1 {
+  color: #e879f9;
+  background-color: #c026d329;
+}
+
+.style2 {
+  color: #4ade80;
+  background-color: #22c55e29;
+}
+
+.style3 {
+  color: #38bdf8;
+  background-color: #0284c729;
+}
+
+.style4 {
+  color: #f472b6;
+  background-color: #db277729;
+}
+
+.style5 {
+  color: #fbbf24;
+  background-color: #f59e0b29;
+}

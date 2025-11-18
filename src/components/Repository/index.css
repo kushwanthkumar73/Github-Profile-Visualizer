@@ -1,0 +1,160 @@
+/* Base Styling (Mobile First) */
+.repositoriesContainer {
+  min-height: 90vh;
+  background-color: #0f172a;
+  padding: 20px;
+}
+
+.repository-loader-container,
+.repositoryFailureContainer,
+.noDataFoundContainer {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.repositoryFailureContainer,
+.noDataFoundContainer {
+  height: 90vh;
+}
+
+.style {
+  color: #ffffff;
+}
+
+/* No Data */
+.repo-no-data-img {
+  width: 180px;
+  height: 180px;
+  opacity: 0.9;
+}
+
+.repo-no-data-heading {
+  font-family: 'HK Grotesk';
+  font-size: 22px;
+  color: #f8fafc;
+  font-weight: 700;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.repo-no-data-desc {
+  font-family: 'HK Grotesk';
+  font-size: 14px;
+  color: #cbd5e1;
+  text-align: center;
+  margin-top: 6px;
+  max-width: 300px;
+  line-height: 1.4;
+}
+
+.goto-home-button {
+  margin-top: 18px;
+  padding: 8px 18px;
+  border-radius: 6px;
+  background: #f8fafc;
+  border: none;
+  font-family: 'HK Grotesk';
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.goto-home-button:hover {
+  background: #e2e8f0;
+}
+
+/* Success Container */
+.repositories-success-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.repositorySuccessHeading {
+  font-family: 'HK Grotesk';
+  font-size: 26px;
+  font-weight: 700;
+  color: #f8fafc;
+  margin-bottom: 20px;
+}
+
+/* Repo List */
+.repositorySuccessListContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* No Data Repository / Analysis */
+.noDataRepoAnalysisContainer {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-data-image {
+  width: 240px;
+  opacity: 0.9;
+}
+
+.noDataHeading {
+  margin-top: 12px;
+  font-family: 'HK Grotesk';
+  font-size: 20px;
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+/* ------------ RESPONSIVE ------------ */
+
+/* Tablets */
+@media (min-width: 768px) {
+  .repo-no-data-img {
+    width: 240px;
+    height: 240px;
+  }
+
+  .repo-no-data-heading {
+    font-size: 26px;
+  }
+
+  .repo-no-data-desc {
+    font-size: 16px;
+  }
+
+  .repositorySuccessHeading {
+    font-size: 32px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .repositoriesContainer {
+    padding: 40px;
+  }
+
+  .repositorySuccessListContainer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .repositorySuccessHeading {
+    font-size: 34px;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1440px) {
+  .repositorySuccessHeading {
+    font-size: 38px;
+  }
+
+  .repo-no-data-img {
+    width: 280px;
+    height: 280px;
+  }
+}

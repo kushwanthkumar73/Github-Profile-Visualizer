@@ -1,0 +1,85 @@
+/* ===============================
+   MAIN NOT FOUND CONTAINER
+================================ */
+
+.notFoundContainer {
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+  text-align: center;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================
+   IMAGE
+================================ */
+
+.not-found-image {
+  width: 55%;
+  max-width: 280px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.05));
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.not-found-heading {
+  font-family: 'HK Grotesk';
+  font-size: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.not-found-des {
+  font-family: 'HK Grotesk';
+  font-size: 15px;
+  line-height: 22px;
+  max-width: 380px;
+  margin-bottom: 25px;
+  color: #cbd5e1;
+}
+
+/* ===============================
+   BUTTON (GO TO HOME)
+================================ */
+
+.go-to-home-button {
+  height: 38px;
+  width: 140px;
+  border-radius: 8px;
+  border: none;
+  background-color: #3b82f6;
+  color: white;
+  font-family: 'HK Grotesk';
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 3px 12px rgba(59, 130, 246, 0.25);
+}
+
+.go-to-home-button:hover {
+  background-color: #60a5fa;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(59, 130, 246, 0.35);
+}

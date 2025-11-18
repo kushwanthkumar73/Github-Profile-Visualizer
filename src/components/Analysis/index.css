@@ -1,0 +1,257 @@
+/* ===========================
+   ANALYSIS MAIN CONTAINERS
+=========================== */
+
+.analysisContainer {
+  min-height: 100vh;
+  background: #0f172a;
+  padding-bottom: 40px;
+}
+
+.testcaseContainer {
+  width: 100%;
+  padding-top: 30px;
+}
+
+.analysisTestHeading {
+  font-family: 'HK Grotesk';
+  font-size: 30px;
+  color: #fff;
+  font-weight: 600;
+  padding-left: 30px;
+  letter-spacing: 0.5px;
+}
+
+@media screen and (min-width: 768px) {
+  .analysisTestHeading {
+    padding-left: 250px;
+  }
+}
+
+/* ===========================
+   LOADING & FAILURE
+=========================== */
+
+.analysis-loader-container,
+.analysisFailureContainer,
+.noDataFoundContainer {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.analysisFailureContainer img,
+.noDataFoundContainer img {
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.07));
+}
+
+.style {
+  color: white;
+}
+
+/* ===========================
+   NO DATA VIEW
+=========================== */
+
+.analysis-no-data-img {
+  height: 260px;
+  width: 260px;
+}
+
+.analysis-no-data-heading {
+  font-family: 'HK Grotesk';
+  font-size: 24px;
+  color: #f8fafc;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.analysis-no-data-desc {
+  font-family: 'HK Grotesk';
+  font-size: 15px;
+  color: #cbd5e1;
+  margin-top: 6px;
+  max-width: 300px;
+  text-align: center;
+}
+
+.goto-home-button {
+  margin-top: 18px;
+  padding: 8px 16px;
+  font-family: 'HK Grotesk';
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.goto-home-button:hover {
+  background-color: #60a5fa;
+}
+
+/* ===========================
+   SUCCESS VIEW MAIN LAYOUT
+=========================== */
+
+.analysisSuccessContainer {
+  min-height: 90vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.AnalysisSuccessViewContainer {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .AnalysisSuccessViewContainer {
+    padding-top: 40px;
+  }
+}
+
+/* ===========================
+   LINEAR CHART CARD
+=========================== */
+
+.linearChartContainer {
+  width: 100%;
+  max-width: 900px;
+  background-color: #132240;
+  padding: 20px 20px 15px 20px;
+  border-radius: 14px;
+  margin-top: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+@media screen and (min-width: 768px) {
+  .linearChartContainer {
+    width: 78%;
+  }
+}
+
+/* ===========================
+   PIE CHART SECTION
+=========================== */
+
+.langRepoCommitCountContainer {
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .langRepoCommitCountContainer {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.pielanguageCountContainer,
+.pielCommitanguageCountContainer {
+  background-color: #132240;
+  padding: 25px;
+  border-radius: 14px;
+  width: 90%;
+  max-width: 420px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+@media screen and (min-width: 768px) {
+  .pielanguageCountContainer {
+    margin-right: 40px;
+  }
+
+  .pielCommitanguageCountContainer {
+    margin-left: 40px;
+  }
+}
+
+.pieLangCountHeadingRep,
+.pieLangCountHeading {
+  font-family: 'HK Grotesk';
+  color: #f8fafc;
+  padding-bottom: 18px;
+  font-weight: 500;
+}
+
+.pieLangCountHeadingRep {
+  font-size: 28px;
+}
+
+.pieLangCountHeading {
+  font-size: 24px;
+}
+
+/* ===========================
+   COMMITS PER REPO SECTION
+=========================== */
+
+.repoCommitDescContainer {
+  margin-top: 40px;
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+  background-color: #132240;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.repoCommitContainer {
+  width: 100%;
+}
+
+.repoCommitHeading {
+  font-family: 'HK Grotesk';
+  font-size: 24px;
+  color: #f8fafc;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* ===========================
+   REPO LIST ITEMS
+=========================== */
+
+.list {
+  font-family: 'HK Grotesk';
+  font-size: 18px;
+  color: #e2e8f0;
+  list-style: none;
+  margin: 6px 0;
+  letter-spacing: 0.3px;
+}
+
+/* ===========================
+   PAGE HEADING
+=========================== */
+
+.analysisHeadingContainer {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.analysis {
+  font-family: 'HK Grotesk';
+  font-size: 30px;
+  color: #fff;
+  font-weight: 600;
+}

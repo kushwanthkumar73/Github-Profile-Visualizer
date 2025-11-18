@@ -1,0 +1,125 @@
+/* MAIN DETAILS WRAPPER */
+.repoItemDetailsContainer {
+  min-height: 90vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  background: transparent;
+}
+
+@media screen and (min-width: 768px) {
+  .repoItemDetailsContainer {
+    padding-left: 260px;
+    padding-right: 260px;
+  }
+}
+
+/* MAIN CARD CONTAINER */
+.repositoryItemContainer1 {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  padding: 18px;
+  transition: 0.25s ease;
+}
+
+.repositoryItemContainer1:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media screen and (min-width: 768px) {
+  .repositoryItemContainer1 {
+    padding: 28px;
+  }
+}
+
+/* COMMIT + ISSUES BOX CONTAINER */
+.commit-issues-count-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .commit-issues-count-container {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+/* INDIVIDUAL COUNT BOX */
+.repo-item-counts-container {
+  width: 160px;
+  min-height: 75px;
+  border-radius: 10px;
+  border: 1px solid rgba(203, 213, 225, 0.4);
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s ease;
+}
+
+.repo-item-counts-container:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+/* COUNT BOX TEXT */
+.repo-item-count-heading {
+  font-family: 'HK Grotesk';
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 3px;
+  letter-spacing: 0.3px;
+}
+
+.repo-item-counts {
+  font-family: 'HK Grotesk';
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* CONTRIBUTORS SECTION */
+.contributors-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 25px;
+}
+
+.contributors-heading {
+  font-family: 'HK Grotesk';
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.contributors-desc {
+  font-family: 'HK Grotesk';
+  font-size: 16px;
+  color: #ccd6f6;
+}
+
+.contributors-images-container {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* PIECHART HEADING */
+.pieChart-language-heading {
+  font-family: 'HK Grotesk';
+  font-size: 22px;
+  color: #f8fafc;
+  font-weight: 700;
+  margin-top: 25px;
+}
